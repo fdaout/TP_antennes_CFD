@@ -1,0 +1,100 @@
+[
+  {
+    "objectID": "slide_TP_antenne.html#objectifs",
+    "href": "slide_TP_antenne.html#objectifs",
+    "title": "Support TPs: Base des antennes",
+    "section": "Objectifs",
+    "text": "Objectifs\n\nSérie de Travaux Pratiques (TPs) axée sur les antennes.\nConçue pour des techniciens ayant des bases en hyperfréquences mais peu d’expérience en mesure RF.\nPour illustrer les notions clés des antennes de manière pratique.\n\n\n\n\n\nContexte\n\n\nCes travaux pratiques sont modulables sur une durée de 4H30 et peuvent être réalisés par groupes de 2 ou 3 stagiaires (pour un total de 6 stagiaires), optimisant ainsi l’utilisation du matériel disponible. Ils ont été élaborés dans le cadre d’une formation au CFD afin de compléter une formation théorique sur les antennes."
+  },
+  {
+    "objectID": "slide_TP_antenne.html#les-grandeurs-fondamentales-des-antennes",
+    "href": "slide_TP_antenne.html#les-grandeurs-fondamentales-des-antennes",
+    "title": "Support TPs: Base des antennes",
+    "section": "1️⃣ Les grandeurs fondamentales des antennes",
+    "text": "1️⃣ Les grandeurs fondamentales des antennes\nImpédance d’entrée \\(Z_{in}\\)\n\nDéfinit la relation entre tension et courant à l’entrée de l’antenne.\nSouvent exprimée sous la forme \\(Z_{in} = R + jX\\) où :\n\n\\(R\\) = résistance (associée aux pertes et rayonnement)\n\\(X\\) = réactance (capacitive ou inductive)\n\n\nCoefficient de réflexion \\(\\Gamma\\)\n\\[\n\\Gamma = \\frac{Z_{in} - Z_0}{Z_{in} + Z_0}\n\\]\n\n\\(Z_0\\) : impédance caractéristique du système (souvent 50 Ω)\nPermet de calculer le Rapport d’onde stationnaire (ROS ou VSWR) :\n\n\\[\nROS = \\frac{1 + |\\Gamma|}{1 - |\\Gamma|}\n\\]\nParamètre \\(S_{11}\\)\n\nParamètre de rétrodiffusion mesuré par le VNA (NanoVNA ici).\nExprimé en dB :\n\n\\[\nS_{11} (dB) = 20 \\log |\\Gamma|\n\\]\n\nPlus \\(S_{11}\\) est faible, meilleure est l’adaptation."
+  },
+  {
+    "objectID": "slide_TP_antenne.html#le-rayonnement-dune-antenne",
+    "href": "slide_TP_antenne.html#le-rayonnement-dune-antenne",
+    "title": "Support TPs: Base des antennes",
+    "section": "2️⃣ Le rayonnement d’une antenne",
+    "text": "2️⃣ Le rayonnement d’une antenne\nDiagramme de rayonnement\n\nReprésente la puissance rayonnée en fonction de la direction.\nDeux types :\n\nChamp proche (near field) : interactions complexes proche de l’antenne.\nChamp lointain (far field) : zone de mesure stable, théorique :\n\n\n\\[\nR &gt; \\frac{2D^2}{\\lambda}\n\\]\navec \\(D\\) la plus grand dimension de l’antenne.\nDirectivité \\(D\\)\n\nCapacité de concentration du rayonnement dans une direction donnée.\n\nGain \\(G\\)\n\\[\nG = D \\cdot \\eta\n\\]\n\n\\(\\eta\\) = rendement de l’antenne.\n\nLargeur de faisceau (HPBW)\n\nAngle pour lequel le rayonnement chute de 3 dB par rapport au maximum."
+  },
+  {
+    "objectID": "slide_TP_antenne.html#mesure-de-puissance-rayonnée",
+    "href": "slide_TP_antenne.html#mesure-de-puissance-rayonnée",
+    "title": "Support TPs: Base des antennes",
+    "section": "3️⃣ Mesure de puissance rayonnée",
+    "text": "3️⃣ Mesure de puissance rayonnée\n\nOn mesure en général la puissance relative (comparaison entre antennes).\nLa loi de transmission radio (en champ libre) :\n\n\\[\nP_R = P_T + G_T + G_R - L_p\n\\]\navec :\n\\[\nL_p (dB) = 20 \\log \\left( \\frac{4 \\pi R}{\\lambda} \\right)\n\\]\n\nCette équation permet d’évaluer le gain relatif des antennes."
+  },
+  {
+    "objectID": "slide_TP_antenne.html#instruments-de-mesure-utilisés",
+    "href": "slide_TP_antenne.html#instruments-de-mesure-utilisés",
+    "title": "Support TPs: Base des antennes",
+    "section": "4️⃣ Instruments de mesure utilisés",
+    "text": "4️⃣ Instruments de mesure utilisés\n\n\n\nAppareil\nFonction principale\n\n\n\n\nVNA (nanoVNA)\nMesure de \\(S_{11}\\), impédance\n\n\nAnalyseur de spectre\nNiveau de signal reçu\n\n\nGénérateur RF\nSource de signal stable\n\n\nPowermeter\nMesure de puissance sur une bande large\n\n\n\n\n\n\n\nPoints d’attention\n\n\n\nPuissances faibles : pas de danger (max. 0dBm = 1mW).\nManipulations prudentes des connecteurs RF (éviter de forcer)\nCalibrations indispensables avant mesure pour garantir la qualité.\n\n\n\n\n\n👉 Remarque importante : En hyperfréquence, même des erreurs de câblage ou de calibration de quelques dB peuvent fausser les mesures. Chaque branchement doit être soigneusement vérifié."
+  },
+  {
+    "objectID": "slide_TP_antenne.html#objectifs-1",
+    "href": "slide_TP_antenne.html#objectifs-1",
+    "title": "Support TPs: Base des antennes",
+    "section": "Objectifs",
+    "text": "Objectifs\n\n\n\nDécouvrir les concepts fondamentaux d’adaptation d’impédance.\nMesurer le coefficient de réflexion (\\(S_{11}\\)) d’une antenne.\nDéterminer son VSWR et sa bande passante\nObserver l’impact de l’environnement sur les caractéristiques de l’antenne.\n\n\n\n\n\n\n\n\n\n\n\n\n\nMatériel\n\n\nMatériel par groupe (2 stagiaires)\n\n1 Antenne spider “Wifi”\n1 NanoVNA\n1 Atténuateur 10 dB\nCâbles coaxiaux, adaptateurs SMA\nCharge adaptée 50 Ohms\n\nDurée estimée\n1H30"
+  },
+  {
+    "objectID": "slide_TP_antenne.html#déroulement",
+    "href": "slide_TP_antenne.html#déroulement",
+    "title": "Support TPs: Base des antennes",
+    "section": "Déroulement",
+    "text": "Déroulement\n\nMise en route du NanoVNA et calibration :\n\nFamiliarisation avec l’interface du NanoVNA.\nRéalisation d’une calibration complète (Open, Short, Load) sur le port utilisé. Cette étape est cruciale pour obtenir des mesures précises.\n\nMesure du \\(S_{11}\\) de l’antenne :\n\nConnecter l’antenne au NanoVNA.\nAfficher le \\(S_{11}\\) en format Log Mag (dB).\nIdentifier la fréquence de résonance de l’antenne (point où \\(|S_{11}|\\) est minimal)\nMesurer la bande passante à -10 dB de \\(S_{11}\\).\n\nMesure du VSWR\n\nAfficher le \\(S_{11}\\) en format VSWR\nIdentifier la fréquence de résonance de l’antenne (point où \\(VSWR\\) est minimal)\nMesurer la bande passante définie pour un VSWR&lt;2.\n\nAbaque de Smith\n\nAfficher le \\(S_{11}\\) en format “Smith”\nDéterminer l’impédance du point qui correspond à la fréquence de résonance (mesurée ci-dessus)\n\nImpact de l’environnement :\n\nPlacer votre antenne près d’objets métalliques, de votre corps.\nObserver et commenter les variations du \\(S_{11}\\) sur l’écran du NanoVNA. Mettre en évidence la sensibilité de l’antenne à son environnement et la notion de désadaptation.\nRajouter un atténuatteur de 10 dB entre l’antenne et le NanoVNA\nMesurer le VSWR - Conclure.\n\nComparaison avec une charge adaptée :\n\nMesurer le \\(S_{11}\\) d’une charge 50 Ohms. Comparer avec le \\(S_{11}\\) de l’antenne pour bien visualiser ce qu’est une adaptation “parfaite”.\n\n\n\n\n\n\nComplément\n\n\nDocumentation :\n\n“Utilisation du NANO VNA – procédure d’étalonnage” par le Musée de la radio : Ce guide est très clair et didactique. Il explique le rôle des trois bouchons (Open, Short, Load) et détaille la procédure de calibration pas à pas, que ce soit directement sur l’appareil ou via une application.\n\nLien direct vers la documentation\n\n“Le NanoVNA pour les nuls” par F5NDL (disponible via REF85) : Ce document est une excellente ressource pour les débutants. Il aborde les bases du NanoVNA, l’importance de la calibration et guide l’utilisateur à travers les étapes essentielles. C’est une synthèse bien faite de plusieurs sources.\n\nLien direct vers la documentation\n\n\nConseils Importants pour la Calibration :\n\nOSL (Open, Short, Load) : C’est la calibration de base pour les mesures de réflexion (\\(S_{11}\\) comme dans ce TP). Il est crucial d’utiliser les trois bouchons fournis avec le NanoVNA dans le bon ordre.\nTHRU (ou ISOLN/THRU) : Si vous effectuez des mesures de transmission (\\(S{21}\\)), une calibration THRU est également nécessaire. Elle implique de connecter directement les deux ports du NanoVNA avec un câble.\nFréquence de calibration : Calibrez toujours le NanoVNA sur la plage de fréquences que vous allez utiliser pour vos mesures. Une calibration faite pour 100 MHz ne sera pas valide pour des mesures à 2.5 GHz.\nChaîne de mesure : Si vous utilisez un câble ou des adaptateurs entre le NanoVNA et l’antenne, incluez-les dans votre calibration. Branchez-les au NanoVNA, puis effectuez la calibration avec les bouchons au bout de ce câble. Cela permet de soustraire l’influence de ces éléments de la mesure.\n\nAcheter un NanoVNA\n\npassion-radio"
+  },
+  {
+    "objectID": "slide_TP_antenne.html#notions-importantes-abordées",
+    "href": "slide_TP_antenne.html#notions-importantes-abordées",
+    "title": "Support TPs: Base des antennes",
+    "section": "Notions importantes abordées",
+    "text": "Notions importantes abordées\n\nImpédance d’entrée de l’antenne\nCoefficient de réflexion (\\(S_{11}\\)) : \\[S_{11} = \\frac{Z_{in} - Z_0}{Z_{in} + Z_0}\\] où \\(Z_{in}\\) est l’impédance d’entrée de l’antenne et \\(Z_0\\) l’impédance caractéristique de la ligne (50 Ohms).\nVSWR (Voltage Standing Wave Ratio) : \\[\\text{VSWR} = \\frac{1 + |S_{11}|}{1 - |S_{11}|}\\]\nAbaque de Smith\nFréquence de résonance et bande passante\nInfluence de l’environnement"
+  },
+  {
+    "objectID": "slide_TP_antenne.html#objectifs-2",
+    "href": "slide_TP_antenne.html#objectifs-2",
+    "title": "Support TPs: Base des antennes",
+    "section": "Objectifs",
+    "text": "Objectifs\n\n\n\nComprendre le concept de diagramme de rayonnement.\nRéaliser des mesures en champ lointain.\nDéterminer le gain d’une antenne.\nIllustrer l notion de polarisation d’une antenne.\n\n\n\n\n\n\n\n\n\nMatériel\n\n\nMatériel par groupe (2 stagiaires)\n\n1 Antenne “spider” 2.5 GHz (antenne à caractériser)\n2 Antennes Boite a T 2.5 GHz (antenne de référence, G = 5dBi)\n1 Générateur RF (&lt; 3 GHz)\n1 Analyseur de spectre (&lt; 3 GHz) ou powermeter\n2 Pieds ou supports d’antennes (rotatifs si possible)\nCâbles coaxiaux, adaptateurs SMA\nMètre ou télémètre pour la distance\nEspace dégagé (idéalement)\n\nDurée estimée\n\n1H30"
+  },
+  {
+    "objectID": "slide_TP_antenne.html#déroulement-1",
+    "href": "slide_TP_antenne.html#déroulement-1",
+    "title": "Support TPs: Base des antennes",
+    "section": "Déroulement",
+    "text": "Déroulement\n\nPréparation du montage :\n\nPlacer l’antenne “spider” (en émission) sur un support et la connecter au générateur RF (environ 2.5 GHz, puissance faible, par exemple 0 dBm).\nPlacer l’antenne boite a T (en réception) sur un autre support et la connecter à l’analyseur de spectre.\nS’assurer d’une distance suffisante entre les deux antennes pour être en champ lointain. La distance \\(R\\) doit respecter : \\[R &gt; \\frac{2D^2}{\\lambda}\\] où \\(D\\) est la plus grande dimension de l’antenne et \\(\\lambda\\) la longueur d’onde. Expliquer l’importance de cette condition.\nRégler l’analyseur de spectre pour visualiser la fréquence d’émission.\n\nMesure du diagramme de rayonnement de l’antenne boite a T :\n\nMaintenir l’antenne de d’émission fixe et faire tourner l’antenne boite a T par pas angulaires (ex: tous les 15 ou 30 degrés) sur 360 degrés dans le plan horizontal.\nNoter la puissance reçue pour chaque angle.\nTracer (même à main levée sur papier millimétré) le diagramme de rayonnement en coordonnées polaires ou cartésiennes. Identifier le lobe principal, les lobes secondaires et les zéros de rayonnement.\n\nMesure du diagramme de rayonnement de l’antenne spider :\n\nIntervertir les deux antennes\nTracer le diagramme de rayonnement en coordonnées polaires ou cartésiennes. Identifier le lobe principal, les lobes secondaires et les zéros de rayonnement.\n\nMesure du gain relatif :\n\nRemplacer l’antenne “spider” par l’antenne boite a T (celle de référence) en émission, en gardant la même puissance et la même distance.\nMesurer la puissance reçue avec l’antenne boite a T en réception.\nCalculer le gain de l’antenne “spider” par rapport à l’antenne boite a T : \\(G_{\\text{spider} / \\text{boite_a_T}}(\\text{dB}) = P_{\\text{reçue, spider}} (\\text{dBm}) - P_{\\text{reçue, boite_a_T}}(\\text{dBm})\\)\nDiscuter de la signification de cette valeur. En déduire une approximation du gain (en utilisant le gain de l’antenne de référence)\n\nÉtude de la polarisation :\n\nAvec l’antenne “spider” en émission, faire tourner l’antenne boite a T de réception sur elle-même (rotation autour de l’axe de propagation).\nObserver la variation de puissance reçue. Identifier la polarisation de l’antenne (linéaire, circulaire). Si les antennes sont à polarisation linéaire, montrer l’atténuation significative lorsque les polarisations sont croisées (90 degrés)."
+  },
+  {
+    "objectID": "slide_TP_antenne.html#notions-importantes-abordées-1",
+    "href": "slide_TP_antenne.html#notions-importantes-abordées-1",
+    "title": "Support TPs: Base des antennes",
+    "section": "Notions importantes abordées",
+    "text": "Notions importantes abordées\n\nChamp lointain\nDiagramme de rayonnement (lobes, zéros)\nDirectivité et gain (concepts qualitatifs et gain relatif)\nPolarisation des ondes\nChaîne de mesure RF (générateur, analyseur de spectre)"
+  },
+  {
+    "objectID": "slide_TP_antenne.html#objectifs-3",
+    "href": "slide_TP_antenne.html#objectifs-3",
+    "title": "Support TPs: Base des antennes",
+    "section": "Objectifs",
+    "text": "Objectifs\n\n\n\nDécouvrir les antennes Ultra Large Bande (UWB).\nAnalyser la bande passante d’une antenne sur une large gamme de fréquences.\nMettre en évidence l’influence des interactions multi-trajets (réflexions) sur les performances d’une antenne UWB.\n\n\n\n\n\n\n\n\n\nMatériel\n\n\nMatériel par groupe (2 stagiaires)\n\n2 Antennes UWB (0.85 GHz - 6.5 GHz)\n1 NanoVNA ou 1 Générateur RF + 1 Analyseur de Spectre (si le NanoVNA est déjà utilisé)\nCâbles coaxiaux, adaptateurs SMA\nObstacles (plaques métalliques, murs, objets divers)\n\nDurée estimée\n1H30"
+  },
+  {
+    "objectID": "slide_TP_antenne.html#déroulement-2",
+    "href": "slide_TP_antenne.html#déroulement-2",
+    "title": "Support TPs: Base des antennes",
+    "section": "Déroulement",
+    "text": "Déroulement\n\nCaractérisation \\(S_{11}\\) de l’antenne UWB (avec NanoVNA) :\n\nConnecter une antenne UWB au NanoVNA.\nRégler la plage de fréquence du NanoVNA de 0.5 GHz à 3 GHz.\nMesurer et visualiser le \\(S_{11}\\) de l’antenne sur toute sa bande de fonctionnement.\nConstater la large bande passante de ces antennes et comparer avec la bande passante des antennes spider.\n\nLiaison UWB et mesure de puissance transmise (avec Générateur/Analyseur de Spectre) :\n\nConnecter une antenne UWB au générateur RF et l’autre à l’analyseur de spectre.\nRéaliser des mesures de puissance reçue à différentes fréquences (par exemple de 0.5 GHzà 3 GHz par pas de 200MHz) dans la bande de l’UWB, à une distance fixe. Observer la réponse en fréquence de la liaison. La puissance émise est de 0dBm.\nDoubler cette distance et refaire la mesure\n\nImpact des réflexions et multi-trajets :\n\nPlacer un obstacle métallique (par exemple, une plaque) entre les deux antennes UWB ou à proximité des antennes.\nObserver l’effet sur la puissance reçue.\nDéplacer l’obstacle et d’observer les variations.\nPour une fréquence fixe (3 GHz) et une puissance d’émission constante, placer le récepteur à la distance correspondant au champ lointain (cf. TP2).\nRéaliser une mesure de puissance tous les centimètres sur une plage de trois longueurs d’onde.\nReprésenter la variation de la puissance en fonction de la distance.\nRefaire la même étude pour une fréquence de 2GHz.\nLe concept de multi-trajets et son impact sur la qualité du signal permet d’expliquer ce comportement.\n\n\n\n\n\n\nMulti-trajets\n\n\nExplication de la notion de multi-trajets et son impact sur les communications RF\nLorsqu’une onde électromagnétique, émise par une antenne, se propage dans un environnement réel, elle ne suit pas toujours un chemin unique et direct jusqu’à l’antenne de réception. En fait, l’onde peut rencontrer divers obstacles (murs, meubles, personnes, sol, etc.) qui vont l’absorber, la diffracter (contourner l’obstacle) ou, le plus souvent, la réfléchir. Ces réflexions créent de multiples chemins que l’onde peut emprunter pour atteindre le récepteur. C’est ce phénomène que l’on appelle les multi-trajets (ou multipath propagation en anglais):\n\nTrajet Direct (Line of Sight - LOS) : C’est le chemin le plus court et le plus direct entre l’émetteur et le récepteur, s’il n’y a pas d’obstacle.\nTrajets Réfléchis : L’onde frappe une surface (mur, meuble, sol) et est réfléchie dans une nouvelle direction, atteignant le récepteur par un chemin plus long.\nTrajets Diffractés : L’onde contourne des obstacles (par exemple, le coin d’un bâtiment), se “courbant” pour continuer sa propagation.\nTrajets Diffusés : L’onde frappe des surfaces rugueuses (comme des arbres ou des surfaces irrégulières) et est dispersée dans de multiples directions.\n\nChacun de ces chemins alternatifs fait que le signal arrive à l’antenne réceptrice avec un délai différent et une phase différente par rapport au signal du trajet direct. Les multi-trajets sont une cause majeure de dégradation des performances dans les systèmes de communication sans fil, et leurs effets peuvent être complexes :\n\nInterférence Constructive et Destructive (Fading) : Lorsque les ondes arrivant par différents trajets s’additionnent à la même phase, elles se renforcent (interférence constructive), augmentant le signal reçu. Mais si elles arrivent en opposition de phase, elles s’annulent mutuellement (interférence destructive), entraînant une forte diminution, voire une disparition temporaire du signal. C’est ce qu’on appelle l’évanouissement ou fading. Ce phénomène est souvent responsable des “zones mortes” ou des baisses soudaines de la qualité de réception dans un environnement donné.\nÉtalement Temporel (Delay Spread) : Puisque les ondes arrivent avec des retards différents, le signal reçu n’est plus une version “propre” du signal émis, mais une superposition de plusieurs versions décalées dans le temps. Cela peut provoquer un étalement temporel du signal, où les symboles de données se chevauchent, entraînant une interférence inter-symbole (ISI). Pour les communications numériques, cela se traduit par des erreurs de décodage.\nDistorsion du Signal : La combinaison de signaux décalés et atténués différemment sur certaines fréquences peut déformer le spectre du signal, rendant plus difficile pour le récepteur de le démoduler correctement.\n\nEn résumé, la variation de puissance observée en présence de l’obstacle est la preuve directe de l’existence de multiples chemins de propagation (multi-trajets) et de l’interférence entre les signaux arrivant par ces différents chemins."
+  },
+  {
+    "objectID": "slide_TP_antenne.html#notions-importantes-abordées-2",
+    "href": "slide_TP_antenne.html#notions-importantes-abordées-2",
+    "title": "Support TPs: Base des antennes",
+    "section": "Notions importantes abordées",
+    "text": "Notions importantes abordées\n\nAntennes Ultra Large Bande (UWB)\nTrès large bande passante\nRéflexions, trajets multiples, évanouissements (fading)\nApplications des UWB (géolocalisation, communication courte portée)\n\n\n\n\n\nCFD Bourges - Antennes"
+  }
+]
